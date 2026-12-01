@@ -238,7 +238,7 @@ Available in manifest:
 
 The `.mcpb` file includes:
 
-```
+```tree
 ai-changelog-generator.mcpb (ZIP archive)
 ├── manifest.json              # Extension metadata
 ├── bin/                       # Entry points
