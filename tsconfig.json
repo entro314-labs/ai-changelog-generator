@@ -23,11 +23,5 @@
     "types": ["node"]
   },
   "include": ["bin/**/*.ts", "src/**/*.ts"],
-  "exclude": [
-    "dist",
-    "build",
-    "node_modules",
-    "scripts",
-    "server"
-  ]
+  "exclude": ["dist", "build", "node_modules", "scripts", "server"]
 }
