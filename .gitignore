@@ -21,13 +21,6 @@ pids
 *.seed
 *.pid.lock
 
-# Coverage directory used by tools like istanbul
-coverage/
-*.lcov
-
-# nyc test coverage
-.nyc_output
-
 # ESLint cache
 .eslintcache
 
@@ -77,11 +70,9 @@ Thumbs.db
 # Package manager files
 yarn.lock
 package-lock.json
-test/vitest-results
 
-# Test files (temporary/generated)
+# Local scratch scripts
 test-*.ts
-!test/test-*.ts
 
 # Config backups
 *-updated.json

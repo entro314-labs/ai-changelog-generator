@@ -41,7 +41,6 @@ export class ProviderManagerService {
     this.config = config
     this.providers = []
     this.activeProvider = null
-    this.isTestEnvironment = process.env.NODE_ENV === 'test' || process.env.VITEST === 'true'
     this.options = {
       fallbackToDefault: true,
       defaultProviderName: 'openai',
@@ -80,13 +79,9 @@ export class ProviderManagerService {
    */
   loadProviders() {
     try {
-      const providerEntries = (
-        this.isTestEnvironment
-          ? Object.entries(this.providerClasses).filter(([name]) =>
-              ['dummy', 'mock'].includes(name)
-            )
-          : Object.entries(this.providerClasses)
-      ) as Array<[string, new (config: Record<string, any>) => any]>
+      const providerEntries = Object.entries(this.providerClasses) as Array<
+        [string, new (config: Record<string, any>) => any]
+      >
 
       for (const [name, ProviderClass] of providerEntries) {
         try {
@@ -128,17 +123,6 @@ export class ProviderManagerService {
    */
   determineActiveProvider() {
     const { AI_PROVIDER: requestedProvider } = this.config
-
-    if (this.isTestEnvironment) {
-      const dummyProvider = this.findProviderByName('dummy')
-      if (dummyProvider) {
-        this.activeProvider = dummyProvider.instance
-        if (!process.env.MCP_SERVER_MODE) {
-          console.log(colors.infoMessage('🧪 Using dummy provider in test environment'))
-        }
-        return
-      }
-    }
 
     // Handle explicit provider request
     if (requestedProvider && requestedProvider.toLowerCase() !== 'auto') {

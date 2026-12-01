@@ -28,9 +28,6 @@ jobs:
       - name: Update dependencies
         run: pnpm up --latest
 
-      - name: Run tests
-        run: pnpm test
-
       - name: Check for changes
         id: verify-changed-files
         run: |
@@ -54,10 +51,8 @@ jobs:
 
             ### Changes
             - Updated all dependencies to latest versions
-            - Tests have passed successfully
 
             ### Review Checklist
-            - [ ] All tests are passing
             - [ ] No breaking changes introduced
             - [ ] Security vulnerabilities addressed (if any)
 

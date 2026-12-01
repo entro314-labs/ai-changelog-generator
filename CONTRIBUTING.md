@@ -397,46 +397,9 @@ Then, run `pnpm install` to install it.
    - Add a new `when` block to prompt the user for the API key if they select your provider.
    - Update the logic that writes the `.env.local` file to include your provider's configuration.
 
-### 7. Testing Your Provider
+### 7. Try Your Provider
 
-Create tests to verify that your provider works correctly:
-
-1. Basic functionality test:
-
-```javascript
-// test/providers/my-provider.test.js
-const MyProvider = require('../../lib/providers/my-new-provider')
-const config = {
-  MY_PROVIDER_API_KEY: 'test-key',
-  MY_PROVIDER_DEFAULT_MODEL: 'test-model',
-}
-
-describe('MyProvider', () => {
-  let provider
-
-  beforeEach(() => {
-    provider = new MyProvider(config)
-  })
-
-  test('getName returns correct provider name', () => {
-    expect(provider.getName()).toBe('myprovider')
-  })
-
-  test('isAvailable returns true when API key is provided', () => {
-    expect(provider.isAvailable()).toBe(true)
-  })
-
-  // Add more tests for other methods
-})
-```
-
-2. Run the test script:
-
-```bash
-pnpm test
-```
-
-3. Test your provider with the CLI:
+Run the CLI with your provider:
 
 ```bash
 AI_PROVIDER=myprovider MY_PROVIDER_API_KEY=your-key node ./bin/ai-changelog.js

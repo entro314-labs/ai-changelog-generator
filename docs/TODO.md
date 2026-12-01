@@ -73,7 +73,7 @@ High-level roadmap and feature planning for the AI Changelog Generator project.
 
 ### Integration & Automation
 
-- [x] **CI/CD integration** - GitHub Actions workflows for publishing, testing, releases, dependency updates
+- [x] **CI/CD integration** - GitHub Actions workflows for publishing, releases, dependency updates
 - [ ] **Advanced Analytics** - Code quality trends and contribution insights
 - [ ] **Security Integration** - Vulnerability tracking and impact analysis
 

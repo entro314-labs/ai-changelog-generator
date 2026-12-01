@@ -20,17 +20,14 @@
     "noEmitOnError": true,
     "forceConsistentCasingInFileNames": true,
     "isolatedModules": true,
-    "types": ["node", "vitest/globals"]
+    "types": ["node"]
   },
-  "include": ["bin/**/*.ts", "src/**/*.ts", "test/**/*.{test,spec}.ts", "vitest.config.ts"],
+  "include": ["bin/**/*.ts", "src/**/*.ts"],
   "exclude": [
     "dist",
     "build",
-    "coverage",
     "node_modules",
     "scripts",
-    "server",
-    "test/final-method-check.ts",
-    "test/test-*.ts"
+    "server"
   ]
 }

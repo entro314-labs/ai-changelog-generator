@@ -3,12 +3,9 @@
 !examples/.env.example
 *.log
 node_modules/
-coverage/
-.nyc_output/
 
 # Development scripts and configs
 demo-*.ts
-test-*.ts
 validate-*.ts
 setup-*.ts
 cli.js
@@ -37,7 +34,6 @@ package-lock.json
 yarn.lock
 
 # Example config (but keep in examples/)
-test/vitest-results
 ai-changelog-generator.mcpb
 docs/AI-Providers-Troubleshooting.md
 docs/Provider-Examples.md

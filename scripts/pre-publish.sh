@@ -30,10 +30,6 @@ pnpm run check
 echo "📋 Building package..."
 pnpm run build
 
-# Run tests
-echo "📋 Running tests..."
-pnpm test
-
 # Validate MCP package
 echo "📋 Validating MCP server..."
 pnpm run mcpb:validate

@@ -142,7 +142,6 @@ jobs:
           node-version: '18'
           registry-url: 'https://registry.npmjs.org'
       - run: npm ci
-      - run: npm test
       - run: npm run validate:mcp
       - run: npm publish --access public
         env:

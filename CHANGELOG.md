@@ -95,7 +95,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - The MCP server now reports its real package version; a fixed relative path resolved to a
   nonexistent file in the built layout, so it advertised `1.0.0` to every client.
 - Upgraded to TypeScript 7, `js-yaml` 5 (named exports; empty configs short-circuit to defaults),
-  `openai` 7, `@google/genai` 2, `@anthropic-ai/sdk` 0.116, Vitest 4.1.10 and the current Oxc
+  `openai` 7, `@google/genai` 2, `@anthropic-ai/sdk` 0.116 and the current Oxc
   toolchain.
 - Removed 11 unused dependencies from the core package and 3 from the extension.
 - VS Code: the `model` setting now maps to `AI_MODEL` (it previously mapped to `OPENAI_MODEL` and so
@@ -104,6 +104,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - VS Code: release generation stops when there are no unreleased commits instead of proposing a
   patch bump.
 - Repaired the release and provider-test CI workflows, which could not succeed in their prior form.
+
+### Removed
+
+- Automated test suite, test tooling and CI test jobs.
 
 ### Security
 
